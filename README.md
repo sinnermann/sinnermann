@@ -1,37 +1,37 @@
-### Greetings Everyone, I'm Elmar ?? 
+### Greetings Everyone, I'm Elmar 👋 
 
 ## Cloud Computing & Cloud Security Enthusiast | Former Web Developer & Front-End Engineer
-As a **former web developer**, my passion for technology began with designing clean interfaces and building responsive websites. Over the **past year**, I have transitioned my focus into **Cloud Computing**, **Cloud Security**, and **Infrastructure as Code (IaC)**?architecting, securing, and automating serverless and multi-tier solutions on **AWS** using **Terraform** and **Linux**.
+As a **former web developer**, my passion for technology began with designing clean interfaces and building responsive websites. Over the **past year**, I have transitioned my focus into **Cloud Computing**, **Cloud Security**, and **Infrastructure as Code (IaC)**—architecting, securing, and automating serverless and multi-tier solutions on **AWS** using **Terraform** and **Linux**.
 
 I care deeply about resilient architecture, least-privilege security, and clean, well-documented infrastructure. I am also a Constant Learner & Researcher.
 
 
   <img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="500" height="320" />
   
-- ?? currently building & securing cloud architectures with **AWS**, **Terraform**, and **Linux**
-- ?? any freelance or cloud/security work? do reach, [email](mailto:ealijev@gmail.com) 
-- ?? ask me about anything, I'll be happy to help;
+- ☁️ currently building & securing cloud architectures with **AWS**, **Terraform**, and **Linux**
+- 💼 any freelance or cloud/security work? do reach, [email](mailto:ealijev@gmail.com) 
+- 💬 ask me about anything, I'll be happy to help;
 
 **My Experience:**  
 
-- ?? 1+ Year Hands-On Focus in Cloud Computing, Cloud Security, AWS & Terraform
-- ?? 15+ Years Experience in Networks & Networking Concepts
-- ?? 10+ Years Experience in Web Design *(Former Web Developer)*
-- ?? 7+ Years Experience in WordPress Websites Building 
-- ?? 5+ Years Experience in Front-End
-- ?? 2+ Years Experience in Wix & Webflow Websites Building
-- ????? Cloud, Security & Front-end Enthusiast
-- ?? Constant Learner & Researcher
+- ☁️ 1+ Year Hands-On Focus in Cloud Computing, Cloud Security, AWS & Terraform
+- 💻 15+ Years Experience in Networks & Networking Concepts
+- 💻 10+ Years Experience in Web Design *(Former Web Developer)*
+- 💻 7+ Years Experience in WordPress Websites Building 
+- 💻 5+ Years Experience in Front-End
+- 💻 2+ Years Experience in Wix & Webflow Websites Building
+- 👨‍💻 Cloud, Security & Front-end Enthusiast
+- 📚 Constant Learner & Researcher
 
 
-### ?? Connect with me (Section under construction & be available soon):
+### 🤝 Connect with me (Section under construction & be available soon):
 
 [<img alt="sinnerman | Instagram" src="https://img.shields.io/badge/instagram-E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />][instagram]
 [<img alt="sinnerman | LinkedIn" src="https://img.shields.io/badge/linkedin-0077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />][linkedin]
 
 ---
 
-### ?? Cloud, Security & Infrastructure:
+### ☁️ Cloud, Security & Infrastructure:
 
 <img alt="aws" src="https://img.shields.io/badge/AWS-232F3E.svg?&style=for-the-badge&logo=amazon-web-services&logoColor=fff" />&nbsp;
 <img alt="cloud security" src="https://img.shields.io/badge/Cloud%20Security-D32F2F.svg?&style=for-the-badge&logo=shield&logoColor=fff" />&nbsp;
@@ -39,7 +39,7 @@ I care deeply about resilient architecture, least-privilege security, and clean,
 <img alt="linux" src="https://img.shields.io/badge/Linux-FCC624.svg?&style=for-the-badge&logo=linux&logoColor=000" />&nbsp;
 <img alt="python" src="https://img.shields.io/badge/Python-3776AB.svg?&style=for-the-badge&logo=python&logoColor=fff" />&nbsp;
 
-### ?? Web & Front-End Tech Stack *(Former Stack)*:
+### 💻 Web & Front-End Tech Stack *(Former Stack)*:
 
 <img alt="react" src="https://img.shields.io/badge/react-61DAFB.svg?&style=for-the-badge&logo=react&logoColor=fff" />&nbsp;
 <img alt="redux" src="https://img.shields.io/badge/redux-764ABC.svg?&style=for-the-badge&logo=redux&logoColor=fff" />&nbsp;
@@ -53,7 +53,7 @@ I care deeply about resilient architecture, least-privilege security, and clean,
 <img alt="javascript" src="https://img.shields.io/badge/javascript-F7DF1E.svg?&style=for-the-badge&logo=javascript&logoColor=fff" />&nbsp;
 <img alt="bootstrap" src="https://img.shields.io/badge/bootstrap-7610F7.svg?&style=for-the-badge&logo=bootstrap&logoColor=fff" />&nbsp;
 
-### ?? Tools:
+### 🛠 Tools:
 
 <img alt="terraform cli" src="https://img.shields.io/badge/Terraform%20CLI-7B42BC.svg?&style=for-the-badge&logo=terraform&logoColor=fff" />&nbsp;
 <img alt="aws console" src="https://img.shields.io/badge/AWS%20Console%20%26%20SDK-232F3E.svg?&style=for-the-badge&logo=amazon-web-services&logoColor=fff" />&nbsp;
@@ -66,7 +66,7 @@ I care deeply about resilient architecture, least-privilege security, and clean,
 <img alt="gitlab" src="https://img.shields.io/badge/gitlab-380D75.svg?&style=for-the-badge&logo=gitlab&logoColor=fff" />&nbsp;
 
 
-### ?? Certifications:
+### 🎓 Certifications:
  
 
 <p align="left">   
@@ -90,7 +90,7 @@ I care deeply about resilient architecture, least-privilege security, and clean,
 </p> 
 
 
-### ?? Courses
+### 📚 Courses
 
 <p align="left">
   <img alt="AWS Cloud Architecture & Serverless" src="https://img.shields.io/badge/AWS%20Cloud%20%26%20Serverless-232F3E.svg?&style=for-the-badge&logo=amazon-web-services&logoColor=fff" />
